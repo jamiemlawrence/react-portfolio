@@ -1,0 +1,20 @@
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 4rem;
+  }
+  
+  #about {
+    background-color: #f4f4f4;
+  }
+  
+  #projects {
+    background-color: #e0e0e0;
+  }
+  
+  #contact {
+    background-color: #ccc;
+  }
+  
